@@ -67,5 +67,5 @@
 > 위 실패담은 저장소에 기록된 트러블슈팅(week12, week13)을 정리한 것입니다. 발표 전에 직접 한 번 재현해 보고, 실제로 겪은 내용으로 다듬어 쓰는 것이 좋습니다.
 
 ## 5. 제출 / 발표 정보
-- 저장소: https://github.com/Simseongyun/test
+- 저장소: https://github.com/Simseongyun/devops
 - 이미지: `ghcr.io/simseongyun/guestbook`
