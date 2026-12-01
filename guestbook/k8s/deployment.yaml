@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/simseongyun/guestbook:cc715b5
+          image: ghcr.io/simseongyun/guestbook:여기에새태그
           ports:
             - containerPort: 5000
           envFrom:
