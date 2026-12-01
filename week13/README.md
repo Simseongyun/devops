@@ -5,7 +5,7 @@ Kubernetes(Minikube) 환경에서 GitHub Actions, Argo CD, Prometheus/Grafana를
 ## 1. 아키텍처
 
 ```text
-코드 ──git push──▶ GitHub (Simseongyun/test)
+코드 ──git push──▶ GitHub (Simseongyun/devops)
                       │ PR + Branch Protection
                       ▼
                GitHub Actions ──테스트 & 빌드──▶ ghcr.io/simseongyun/guestbook:<해시>
@@ -31,7 +31,7 @@ Kubernetes(Minikube) 환경에서 GitHub Actions, Argo CD, Prometheus/Grafana를
 ## 3. 실행 방법
 
 1. `minikube start --driver=docker`
-2. `gh repo clone Simseongyun/test && cd test/guestbook`
+2. `gh repo clone Simseongyun/devops && cd devops/guestbook`
 3. `kubectl apply -f k8s`
 4. `kubectl get pods` (확인: `guestbook` Pod 2개, `redis` Pod 1개)
 5. `minikube service guestbook`
